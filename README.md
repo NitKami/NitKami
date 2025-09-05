@@ -53,12 +53,13 @@
 
 ## 🏆 Projects
 
-| Project | Description | Tech Used |
-|:---|:---|:---|
-| **Fraud Detection System** | Built a predictive model to identify fraudulent transactions | Python, Machine Learning, EDA |
-| **Car Price Predictor** | Developed a model to predict resale prices of cars | Python, Regression Models |
-| **Intel Image Classification** | Classified natural scenes using CNN models | TensorFlow, Keras |
-
+| Project | Description | Tech Used | Link |
+|:---|:---|:---|:---|
+| **RAG Chatbot** | A chatbot that answers questions from a custom knowledge base using Retrieval-Augmented Generation. | Python, LangChain, OpenAI API | [View Project](https://github.com/NitKami/CSI-Internship-2025/tree/main/week8) |
+| **Topic Modeling** | Discovered latent topics from a text corpus using unsupervised learning models like LDA. | Python, Gensim, NLTK, EDA | [View Project](https://github.com/NitKami/CSI-Internship-2025/tree/main/CSI_project) |
+| **Fraud Detection System** | Built a predictive model to identify fraudulent transactions. | Python, Machine Learning, EDA | [View Project](https://github.com/NitKami/Fraud-Detection-Project) |
+| **Car Price Predictor** | Developed a model to predict resale prices of cars. | Python, Regression Models | [View Project](https://github.com/NitKami/Car_price_predictor) |
+| **Intel Image Classification** | Classified natural scenes using CNN models. | TensorFlow, Keras | [View Project](https://github.com/NitKami/Intel-Image-Classification) |
 ---
 
 ## 🎓 Education & Certifications
