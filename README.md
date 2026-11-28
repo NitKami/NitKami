@@ -1,87 +1,49 @@
-<div align="center">
+## Hi, I'm Nishnat 👋
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=250&section=header&text=Nishnat%20Dangoria&fontSize=70&animation=fadeIn&fontAlignY=40&desc=Data%20Science%20|%20Analytics%20|%20Machine%20Learning&descAlignY=60&descAlign=50" width="100%">
+**Data Scientist / ML Engineer** · B.Tech CSE (Data Science), Amity University, 2026 · Delhi NCR · open to full-time roles
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2000&pause=1000&center=true&width=800&lines=Data+Science+Enthusiast;Business+Analytics+Learner;Aspiring+Machine+Learning+Engineer;Driven+by+Curiosity+and+Impact)](https://git.io/typing-svg)
+I build machine learning and LLM projects end to end: clean the data, pick an honest way to evaluate, and ship something people can use. I care about whether a number holds up, not just how high it is.
 
-</div>
-
----
-
-## 🚀 About Me
-
-<img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="400">
-
-- 🎓 Pursuing BTech in Computer Science & Engineering (Specialization in Data Science) at Amity University
-- 📊 Passionate about solving real-world problems with data and AI
-- 📚 Hands-on experience with Machine Learning, Data Analytics, and Predictive Modeling
-- 🌱 Currently exploring Cloud Computing and Business Intelligence tools
-- 🎯 Always striving to turn data into actionable strategies
+Two data science internships (Celebal Technologies, WaySpire). Currently working with LLM agents and Google Cloud.
 
 ---
 
-## 🛠️ Tech Stack
+### Featured projects
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-### Libraries & Tools
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-3776AB?style=for-the-badge&logo=matplotlib&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit%20Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-
-### Tools & Platforms
-![Google Cloud](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Nishnat's GitHub Stats](https://github-readme-stats.vercel.app/api?username=NitKami&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NitKami&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## 🏆 Projects
-
-| Project | Description | Tech Used | Link |
+| Project | What it does | Result | Stack |
 |:---|:---|:---|:---|
-| **RAG Chatbot** | A chatbot that answers questions from a custom knowledge base using Retrieval-Augmented Generation. | Python, LangChain, OpenAI API | [View Project](https://github.com/NitKami/CSI-Internship-2025/tree/main/week8) |
-| **Topic Modeling** | Discovered latent topics from a text corpus using unsupervised learning models like LDA. | Python, Gensim, NLTK, EDA | [View Project](https://github.com/NitKami/CSI-Internship-2025/tree/main/CSI_project) |
-| **Fraud Detection System** | Built a predictive model to identify fraudulent transactions. | Python, Machine Learning, EDA | [View Project](https://github.com/NitKami/Fraud-Detection-Project) |
-| **Car Price Predictor** | Developed a model to predict resale prices of cars. | Python, Regression Models | [View Project](https://github.com/NitKami/Car_price_predictor) |
-| **Intel Image Classification** | Classified natural scenes using CNN models. | TensorFlow, Keras | [View Project](https://github.com/NitKami/Intel-Image-Classification) |
----
+| **[Data Analyst Agent](https://github.com/NitKami/data-analyst-agent)** | Ask questions about a CSV in plain English; the agent writes and runs its own pandas code, fixes its errors and charts the answer | Shows every step it took; code is checked before it runs; 19 tests | Gemini API, function calling, Streamlit |
+| **[Fraud Detection](https://github.com/NitKami/Fraud-Detection-Project)** | Flags fraud in 6.3M mobile-money transactions where only 0.13% are fraud | 0.98 precision, 0.77 recall, 0.994 ROC-AUC | scikit-learn, Random Forest |
+| **[Customer Lifetime Value](https://github.com/NitKami/customer-lifetime-value-prediction)** | Predicts each customer's next-6-month revenue from 1.07M retail transactions | Top 20% of customers by prediction capture 74% of revenue | LightGBM, BG/NBD |
+| **[Used Car Price Estimator](https://github.com/NitKami/Car_price_predictor)** | Estimates resale price of Indian used cars, with a Streamlit app | R² 0.929 (up from 0.757), zero negative prices | scikit-learn, gradient boosting |
+| **[RAG Q&A Chatbot](https://github.com/NitKami/CSI-Internship-2025/tree/main/week8)** | Answers questions from documents, fully offline | No paid API needed | LangChain, Llama 2, FAISS |
 
-## 🎓 Education & Certifications
-
-- 🎓 **BTech in Computer Science & Engineering (Data Science Specialization)**  
-  Amity University (2022–2026)
-
-- 📜 **Certifications**
-  - IBM Data Science Professional Certificate (Coursera)
+**Other work:** [topic modelling with LDA](https://github.com/NitKami/CSI-Internship-2025/tree/main/CSI_project) · [8-week internship notebooks](https://github.com/NitKami/CSI-Internship-2025) · [Intel scene classification (CNN)](https://github.com/NitKami/Intel-Image-Classification)
 
 ---
 
-## 📫 Let's Connect
+### Tech stack
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nishnat-d/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NitKami)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nishnatdangoria3@gmail.com)
-
-</div>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat-square)
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=150&section=footer" width="100%">
+### Get in touch
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nishnat--d-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nishnat-d/)
+[![Email](https://img.shields.io/badge/Email-nishnatdangoria%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:nishnatdangoria@gmail.com)
