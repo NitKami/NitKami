@@ -6,12 +6,15 @@ I build machine learning and LLM projects end to end: clean the data, pick an ho
 
 Two data science internships (Celebal Technologies, WaySpire). Currently working with LLM agents and Google Cloud.
 
+🚀 **Latest:** [**Aankdo**](https://aankdo.com), an AI data analyst for small Indian businesses, live at **[aankdo.com](https://aankdo.com)** ([code](https://github.com/NitKami/aankdo))
+
 ---
 
 ### Featured projects
 
 | Project | What it does | Result | Stack |
 |:---|:---|:---|:---|
+| **[Aankdo](https://github.com/NitKami/aankdo)** · [live ↗](https://aankdo.com) | AI data analyst for kirana shops, clinics and gyms. Owners ask about sales in English, Hindi or Hinglish, scan handwritten bills into records, and track udhaar and low stock | Deployed product; answers in 2–3 s; LLM-written code runs in a sandbox; 23 tests + CI | FastAPI, React, Gemini, Docker, Cloud Run |
 | **[Data Analyst Agent](https://github.com/NitKami/data-analyst-agent)** | Ask questions about a CSV in plain English; the agent writes and runs its own pandas code, fixes its errors and charts the answer | Shows every step it took; code is checked before it runs; 19 tests | Gemini API, function calling, Streamlit |
 | **[Fraud Detection](https://github.com/NitKami/Fraud-Detection-Project)** | Flags fraud in 6.3M mobile-money transactions where only 0.13% are fraud | 0.98 precision, 0.77 recall, 0.994 ROC-AUC | scikit-learn, Random Forest |
 | **[Customer Lifetime Value](https://github.com/NitKami/customer-lifetime-value-prediction)** | Predicts each customer's next-6-month revenue from 1.07M retail transactions | Top 20% of customers by prediction capture 74% of revenue | LightGBM, BG/NBD |
@@ -33,11 +36,15 @@ Two data science internships (Celebal Technologies, WaySpire). Currently working
 ![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Cloud Run](https://img.shields.io/badge/Cloud_Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
